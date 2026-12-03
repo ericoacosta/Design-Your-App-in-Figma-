@@ -9,4 +9,5 @@ The app also keeps a visitor log and shows the room's house rules.
 - Joshua Magbanua
 - Member 2
 - Member 3
-- Member 4
+- Sabudugo, Jairo
+- Member 5
